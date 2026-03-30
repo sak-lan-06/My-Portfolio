@@ -1,0 +1,56 @@
+/* 
+  Custom styles for Sakshi's Portfolio Website
+  Most styling is handled by Tailwind CSS (CDN in index.html).
+  This file contains specific visual tweaks and custom scrollbar behavior for a premium feel.
+*/
+
+/* Custom scrollbar for an elegant dark mode feel */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0a0a0a; 
+}
+
+::-webkit-scrollbar-thumb {
+    background: #27272a; 
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #3f3f46; 
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px; /* Offset for fixed nav */
+}
+
+/* Base Body Style refinements */
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Selection */
+::selection {
+    background: #3b82f6; /* Blue Primary */
+    color: #ffffff;
+}
+
+/* Card Hover glow effects for extra premium feel */
+.group:hover {
+    box-shadow: 0 10px 40px -10px rgba(59, 130, 246, 0.15); /* Tailwind primary hover */
+}
+
+/* Hide scrollbar for code blocks but allow scroll */
+pre::-webkit-scrollbar {
+    display: none;
+}
+pre {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
